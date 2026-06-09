@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surya Varshith // Cybersecurity Professional</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <!-- External Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<!-- Matrix Rain Canvas -->
+<canvas id="matrix-canvas"></canvas>
+<div class="grid-bg"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     NAVIGATION
+     ═══════════════════════════════════════════════════════════════════════════ -->
+<nav>
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo"><span>[</span>SURYA<span>]</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">./about</a></li>
+      <li><a href="#skills">./skills</a></li>
+      <li><a href="#projects">./projects</a></li>
+      <li><a href="#experience">./xp</a></li>
+      <li><a href="#certifications">./certs</a></li>
+      <li><a href="#contact">./contact</a></li>
+    </ul>
+    <div class="nav-status">SYS:ONLINE</div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()">./about</a>
+  <a href="#skills" onclick="closeMenu()">./skills</a>
+  <a href="#projects" onclick="closeMenu()">./projects</a>
+  <a href="#experience" onclick="closeMenu()">./experience</a>
+  <a href="#certifications" onclick="closeMenu()">./certifications</a>
+  <a href="#journey" onclick="closeMenu()">./journey</a>
+  <a href="#contact" onclick="closeMenu()">./contact</a>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     HERO SECTION
+     ═══════════════════════════════════════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-corner tl"></div>
+  <div class="hero-corner tr"></div>
+  <div class="hero-corner bl"></div>
+  <div class="hero-corner br"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-left reveal">
+        <div class="hero-boot">
+          <span>root@cyberlab:~$ </span><span id="boot-text" class="typed-text"></span>
+        </div>
+        <h1 class="hero-name">
+          <span class="glitch" data-text="SURYA">SURYA</span><br/>
+          <span class="g glitch" data-text="VARSHITH">VARSHITH</span>
+        </h1>
+        <p class="hero-role">B.Tech Cybersecurity · Aspiring Security Professional</p>
+        <p class="hero-desc">
+          Passionate about cybersecurity, secure systems, and continuous learning.
+          I build security tools, study vulnerabilities, and grow every day — because
+          in this field, learning never stops.
+        </p>
+        <div class="hero-ctas">
+          <a href="#resume" class="btn btn-solid">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            VIEW_RESUME
+          </a>
+          <a href="#projects" class="btn btn-g">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
+            PROJECTS
+          </a>
+          <a href="https://www.linkedin.com/in/leelesh-surya-varshith-karri" target="_blank" class="btn btn-c">
+            <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LINKEDIN
+          </a>
+        </div>
+        <div class="hero-stats reveal reveal-delay-2">
+          <div class="stat"><div class="stat-num">4+</div><div class="stat-label">PROJECTS</div></div>
+          <div class="stat"><div class="stat-num">6+</div><div class="stat-label">CERTS</div></div>
+          <div class="stat"><div class="stat-num">7.7</div><div class="stat-label">CGPA</div></div>
+        </div>
+      </div>
+      <div class="hero-photo-wrap reveal reveal-delay-3">
+        <div class="hex-frame">
+          <div class="hex-ring3"></div>
+          <div class="hex-ring2"></div>
+          <div class="hex-ring"></div>
+          <div class="photo-box">
+            <div class="scan-line"></div>
+            <img src="assets/profile.jpg" alt="Surya Varshith Profile" class="profile-img" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     ABOUT SECTION
+     ═══════════════════════════════════════════════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="s-header reveal">
+      <div class="s-eye">01.about_me</div>
+      <h2 class="s-title">Who I Am</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal reveal-delay-1">
+        <p>Hi — I'm <strong>Surya Varshith</strong>, a fresh B.Tech graduate in Computer Science & Engineering from Vignan's Institute of Information Technology. Cybersecurity isn't just my major — it's genuinely what I want to do.</p>
+        <p>I got hooked early on understanding <strong>how systems break</strong> before learning how to defend them. That curiosity led me to build port scanners, create encryption tools, work on web monitoring systems, and eventually land an internship at <strong>ISRO SAC</strong> — where I observed mission-critical engineering workflows up close.</p>
+        <p>I'm the type of person who opens a CVE database for fun, sets up local labs to test vulnerability tools, and believes that <strong>continuous learning</strong> is the only real competitive advantage in this field.</p>
+        <p>Beyond security, I build full-stack web applications — giving me a developer's perspective on <strong>where vulnerabilities actually live</strong> in real codebases.</p>
+        <div class="edu-card">
+          <div class="edu-badge">// EDUCATION</div>
+          <div class="edu-degree">B.TECH — COMPUTER SCIENCE & ENGINEERING</div>
+          <div class="edu-school">Vignan's Institute of Information Technology, Duvvada</div>
+          <div class="edu-meta">
+            <span>2022 — 2026</span>
+            <span class="cgpa">CGPA: 7.7</span>
+          </div>
+        </div>
+      </div>
+      <div class="fact-cards reveal reveal-delay-2">
+        <div class="fact-card">
+          <div class="fact-icon">🔍</div>
+          <div class="fact-text"><h4>Security Mindset</h4><p>I think offensively to build defensive solutions — understanding attack vectors before designing protections.</p></div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-icon">🛠️</div>
+          <div class="fact-text"><h4>Builder First</h4><p>I don't just study concepts — I build tools, break things in lab environments, and learn through doing.</p></div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-icon">📡</div>
+          <div class="fact-text"><h4>ISRO Research Trainee</h4><p>Contributing to research workflows at ISRO SAC, gaining insight into high-reliability engineering systems.</p></div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-icon">📚</div>
+          <div class="fact-text"><h4>Continuous Learner</h4><p>Active on Cisco NetAcad, ServiceNow, and TCS ION — always stacking relevant credentials.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     SKILLS SECTION
+     ═══════════════════════════════════════════════════════════════════════════ -->
+<section id="skills">
+  <div class="container">
+    <div class="s-header reveal">
+      <div class="s-eye">02.skills</div>
+      <h2 class="s-title">Technical Arsenal</h2>
+      <p class="s-sub">A growing toolkit across cybersecurity, development, and cloud infrastructure.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-cat reveal reveal-delay-1">
+        <div class="skill-cat-head"><div class="skill-cat-icon">🔐</div><div class="skill-cat-name">CYBERSECURITY</div></div>
+        <div class="skill-tags">
+          <span class="skill-tag">Networking</span><span class="skill-tag">Security Fundamentals</span>
+          <span class="skill-tag">Vulnerability Assessment</span><span class="skill-tag">SIEM Basics</span>
+          <span class="skill-tag">SOC Fundamentals</span><span class="skill-tag">Web App Security</span>
+          <span class="skill-tag">Cryptography</span><span class="skill-tag">Wireshark</span>
+          <span class="skill-tag">Nmap</span><span class="skill-tag">Burp Suite</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal reveal-delay-2">
+        <div class="skill-cat-head"><div class="skill-cat-icon">💻</div><div class="skill-cat-name">PROGRAMMING</div></div>
+        <div class="skill-tags">
+          <span class="skill-tag c">Python</span><span class="skill-tag c">JavaScript</span>
+          <span class="skill-tag c">C / C++</span><span class="skill-tag c">HTML + CSS</span>
+          <span class="skill-tag c">Bash Scripting</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal reveal-delay-3">
+        <div class="skill-cat-head"><div class="skill-cat-icon">⚙️</div><div class="skill-cat-name">DEVELOPMENT</div></div>
+        <div class="skill-tags">
+          <span class="skill-tag">React</span><span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Express</span><span class="skill-tag">MongoDB</span>
+          <span class="skill-tag">Flask</span><span class="skill-tag">REST APIs</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal reveal-delay-4">
+        <div class="skill-cat-head"><div class="skill-cat-icon">☁️</div><div class="skill-cat-name">CLOUD & TOOLS</div></div>
+        <div class="skill-tags">
+          <span class="skill-tag c">AWS</span><span class="skill-tag c">Linux</span>
+          <span class="skill-tag c">Git / GitHub</span><span class="skill-tag c">VSCode</span>
+          <span class="skill-tag c">ServiceNow</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     PROJECTS SECTION
+     ═══════════════════════════════════════════════════════════════════════════ -->
+<section id="projects">
+  <div class="container">
+    <div class="s-header reveal">
+      <div class="s-eye">03.projects</div>
+      <h2 class="s-title">What I've Built</h2>
+      <p class="s-sub">Real tools solving real problems — from network recon to secure web applications.</p>
+    </div>
+    <div class="projects-grid">
+      <div class="proj-card reveal reveal-delay-1">
+        <div class="proj-num">PROJECT / 01</div>
+        <div class="proj-icon">🔌</div>
+        <h3 class="proj-title">Mini Port Scanner</h3>
+        <p class="proj-desc">Network defenders need fast, reliable port enumeration to map exposed services. Built a web-based multi-threaded IP and port scanner using Flask — providing real-time scan results in a clean UI.</p>
+        <div class="proj-tags"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">Threading</span><span class="ptag">Networking</span></div>
+        <div class="proj-learn"><strong>Key Learning:</strong> How multi-threading dramatically reduces scan time, and why input validation is critical in security tools to prevent unintended behavior.</div>
+        <a href="https://github.com/leelesh08" target="_blank" class="proj-link">
+          <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+          VIEW_SOURCE
+        </a>
+      </div>
+      <div class="proj-card reveal reveal-delay-2">
+        <div class="proj-num">PROJECT / 02</div>
+        <div class="proj-icon">🛡️</div>
+        <h3 class="proj-title">Web Guard — Automated Monitoring</h3>
+        <p class="proj-desc">Organizations need to detect unauthorized webpage changes — a common indicator of defacement attacks. Built a Selenium-based DOM monitoring system with hash comparison and automated email alerts.</p>
+        <div class="proj-tags"><span class="ptag">Python</span><span class="ptag">Selenium</span><span class="ptag">Automation</span><span class="ptag">SMTP</span></div>
+        <div class="proj-learn"><strong>Key Learning:</strong> DOM hashing as a lightweight integrity check, and how automated pipelines can serve as a first line of security monitoring.</div>
+        <a href="https://github.com/leelesh08" target="_blank" class="proj-link">
+          <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+          VIEW_SOURCE
+        </a>
+      </div>
+      <div class="proj-card reveal reveal-delay-3">
+        <div class="proj-num">PROJECT / 03</div>
+        <div class="proj-icon">🔒</div>
+        <h3 class="proj-title">Secure Web App — Card Encryption</h3>
+        <p class="proj-desc">Sensitive financial data requires strong client-side protection before transmission. Built a secure website that encrypts credit card details using JavaScript and cryptographic libraries.</p>
+        <div class="proj-tags"><span class="ptag">JavaScript</span><span class="ptag">Cryptography</span><span class="ptag">Web Security</span><span class="ptag">Encryption</span></div>
+        <div class="proj-learn"><strong>Key Learning:</strong> Client-side encryption vs server-side, the importance of key management, and how cryptographic libraries abstract low-level operations safely.</div>
+        <a href="https://github.com/leelesh08" target="_blank" class="proj-link">
+          <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+          VIEW_SOURCE
+        </a>
+      </div>
+      <div class="proj-card reveal reveal-delay-4">
+        <div class="proj-num">PROJECT / 04</div>
+        <div class="proj-icon">🖼️</div>
+        <h3 class="proj-title">Image Encryption Tool</h3>
+        <p class="proj-desc">Visual data containing sensitive information needs protection beyond standard file encryption. Developed a Python-based tool for image encryption and secure data storage to protect sensitive visual information.</p>
+        <div class="proj-tags"><span class="ptag">Python</span><span class="ptag">Cryptography</span><span class="ptag">Data Protection</span><span class="ptag">File Security</span></div>
+        <div class="proj-learn"><strong>Key Learning:</strong> Applying symmetric encryption to binary file data, and the practical challenges of secure key storage and retrieval.</div>
+        <a href="https://github.com/leelesh08" target="_blank" class="proj-link">
+          <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+          VIEW_SOURCE
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     EXPERIENCE SECTION
+     ═══════════════════════════════════════════════════════════════════════════ -->
+<section id="experience">
+  <div class="container">
+    <div class="s-header reveal">
+      <div class="s-eye">04.experience</div>
+      <h2 class="s-title">Work Experience</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-dot special"></div>
+        <div class="tl-card">
+          <div class="tl-meta"><span class="tl-badge isro">CURRENT</span><span class="tl-date">Jan 2026 — Present</span></div>
+          <div class="tl-title">Research Trainee</div>
+          <div class="tl-company">ISRO SAC (Space Applications Centre)</div>
+          <ul class="tl-points">
+            <li>Working in a research-driven environment focusing on real-world engineering workflows and system-level problem solving.</li>
+            <li>Observed and studied engineering workflows used in mission-critical systems, gaining insight into reliability and validation standards.</li>
+            <li>Strengthened understanding of disciplined coding, debugging, and system reliability requirements in high-precision environments.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item reveal reveal-delay-1">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-meta"><span class="tl-badge">INTERNSHIP</span><span class="tl-date">Apr – May 2024</span></div>
+          <div class="tl-title">Cyber Security Analyst</div>
+          <div class="tl-company">Slash Mark (Online)</div>
+          <ul class="tl-points">
+            <li>Gained hands-on experience in web application security, data protection, and encryption techniques.</li>
+            <li>Developed tools for image encryption and secure data storage to protect sensitive information.</li>
+            <li>Applied security principles to real-world development tasks — bridging the gap between theory and practice.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     CERTIFICATIONS SECTION
+     ═══════════════════════════════════════════════════════════════════════════ -->
+<section id="certifications">
+  <div class="container">
+    <div class="s-header reveal">
+      <div class="s-eye">05.certifications</div>
+      <h2 class="s-title">Credentials & Certifications</h2>
+      <p class="s-sub">Industry certifications that validate technical foundations.</p>
+    </div>
+    <div class="certs-grid">
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-logo">🛡️</div>
+        <div class="cert-issuer">CISCO NETACAD</div>
+        <div class="cert-name">Introduction to Cybersecurity</div>
+        <div class="cert-date">Feb 2025</div>
+      </div>
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-logo">🌐</div>
+        <div class="cert-issuer">CISCO NETACAD</div>
+        <div class="cert-name">CCNA — Networking Fundamentals</div>
+        <div class="cert-date">Feb 2025</div>
+      </div>
+      <div class="cert-card reveal reveal-delay-3">
+        <div class="cert-logo">🐍</div>
+        <div class="cert-issuer">CISCO NETACAD</div>
+        <div class="cert-name">Python Essentials 1 & 2</div>
+        <div class="cert-date">Feb 2025</div>
+      </div>
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-logo">⚙️</div>
+        <div class="cert-issuer">SERVICENOW</div>
+        <div class="cert-name">Certified System Administrator (CSA)</div>
+        <div class="cert-date">July 2025</div>
+      </div>
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-logo">🧩</div>
+        <div class="cert-issuer">SERVICENOW</div>
+        <div class="cert-name">Certified Application Developer (CAD)</div>
+        <div class="cert-date">July 2025</div>
+      </div>
+      <div class="cert-card reveal reveal-delay-3">
+        <div class="cert-logo">🏆</div>
+        <div class="cert-issuer">TCS ION</div>
+        <div class="cert-name">Career Edge — Young Professional</div>
+        <div class="cert-date">July 2022</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     JOURNEY SECTION
+     ═══════════════════════════════════════════════════════════════════════════ -->
+<section id="journey">
+  <div class="container">
+    <div class="s-header reveal">
+      <div class="s-eye">06.timeline</div>
+      <h2 class="s-title">My Growth Timeline</h2>
+      <p class="s-sub">From curious student to aspiring security professional — each milestone shaped the next.</p>
+    </div>
+    <div class="journey-wrap">
+      <div class="journey-line"></div>
+      <div class="journey-items">
+        <div class="journey-item reveal">
+          <div class="journey-content"><div class="journey-year">2022</div><div class="journey-title-txt">Started B.Tech CSE</div><div class="journey-desc">Enrolled at Vignan's Institute of IT. First exposure to programming, networking, and systems — discovered a strong pull toward security topics.</div></div>
+          <div class="journey-node"><div class="journey-dot"></div></div>
+          <div class="journey-empty"></div>
+        </div>
+        <div class="journey-item reveal reveal-delay-1">
+          <div class="journey-empty"></div>
+          <div class="journey-node"><div class="journey-dot"></div></div>
+          <div class="journey-content"><div class="journey-year">2023</div><div class="journey-title-txt">First Security Projects</div><div class="journey-desc">Built first Python security tools — port scanner and web monitoring system. Started studying networking and vulnerability concepts independently.</div></div>
+        </div>
+        <div class="journey-item reveal reveal-delay-2">
+          <div class="journey-content"><div class="journey-year">2024</div><div class="journey-title-txt">Cybersecurity Internship</div><div class="journey-desc">Completed a Cyber Security Analyst internship at Slash Mark — hands-on work with web app security, encryption tools, and data protection techniques.</div></div>
+          <div class="journey-node"><div class="journey-dot"></div></div>
+          <div class="journey-empty"></div>
+        </div>
+        <div class="journey-item reveal reveal-delay-3">
+          <div class="journey-empty"></div>
+          <div class="journey-node"><div class="journey-dot"></div></div>
+          <div class="journey-content"><div class="journey-year">2025</div><div class="journey-title-txt">Cisco & ServiceNow Certifications</div><div class="journey-desc">Completed CCNA, Cybersecurity Essentials, and Python Essentials through Cisco NetAcad. Earned ServiceNow CSA and CAD certifications.</div></div>
+        </div>
+        <div class="journey-item reveal reveal-delay-4">
+          <div class="journey-content"><div class="journey-year">2026</div><div class="journey-title-txt">ISRO SAC Research Trainee</div><div class="journey-desc">Currently working as a Research Trainee at ISRO Space Applications Centre — observing mission-critical engineering practices and rigorous problem-solving standards.</div></div>
+          <div class="journey-node"><div class="journey-dot"></div></div>
+          <div class="journey-empty"></div>
+        </div>
+        <div class="journey-item reveal reveal-delay-1">
+          <div class="journey-empty"></div>
+          <div class="journey-node"><div class="journey-dot" style="border-color:var(--c);box-shadow:0 0 10px rgba(0,229,255,0.3)"></div></div>
+          <div class="journey-content"><div class="journey-year" style="color:var(--c)">NEXT</div><div class="journey-title-txt">Aspiring Security Professional</div><div class="journey-desc">Targeting roles in SOC analysis, penetration testing, or application security — continuing to build skills and earn advanced certifications.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     RESUME SECTION
+     ═══════════════════════════════════════════════════════════════════════════ -->
+<section id="resume">
+  <div class="container">
+    <div class="reveal">
+      <div class="s-eye">07.resume</div>
+    </div>
+    <div class="resume-box reveal reveal-delay-1">
+      <div class="resume-icon">📄</div>
+      <div class="resume-title">DOWNLOAD_RESUME.EXE</div>
+      <p class="resume-desc">A one-page summary of my education, experience, skills, certifications, and projects. Built for recruiters who appreciate clarity and substance over fluff.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <a href="resume.html" target="_blank" class="btn btn-solid">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          VIEW_RESUME
+        </a>
+        <a href="https://www.linkedin.com/in/leelesh-surya-varshith-karri" target="_blank" class="btn btn-c">
+          VIEW_LINKEDIN
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     CONTACT SECTION
+     ═══════════════════════════════════════════════════════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="s-header reveal">
+      <div class="s-eye">08.contact</div>
+      <h2 class="s-title">Establish Connection</h2>
+      <p class="s-sub">Open to internships, junior roles, collaborations, and conversations about cybersecurity.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <p style="font-size:14px;color:var(--text-m);line-height:1.8;margin-bottom:8px;font-family:var(--body)">
+          Whether you're a recruiter evaluating candidates, a fellow student wanting to collaborate on a project, or just someone who wants to talk security — I'm always happy to connect.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:karrileeleshsuryavarshith@gmail.com" class="contact-link">
+            <div class="contact-link-icon">✉️</div>
+            <div class="contact-link-text"><h4>EMAIL</h4><p>karrileeleshsuryavarshith@gmail.com</p></div>
+          </a>
+          <a href="https://www.linkedin.com/in/leelesh-surya-varshith-karri" target="_blank" class="contact-link">
+            <div class="contact-link-icon"><svg width="18" height="18" fill="#00e5ff" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></div>
+            <div class="contact-link-text"><h4>LINKEDIN</h4><p>leelesh-surya-varshith-karri</p></div>
+          </a>
+          <a href="https://github.com/leelesh08" target="_blank" class="contact-link">
+            <div class="contact-link-icon"><svg width="18" height="18" fill="#00ff41" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg></div>
+            <div class="contact-link-text"><h4>GITHUB</h4><p>github.com/leelesh08</p></div>
+          </a>
+          <a href="tel:+919494571178" class="contact-link">
+            <div class="contact-link-icon">📱</div>
+            <div class="contact-link-text"><h4>PHONE</h4><p>+91 9494571178</p></div>
+          </a>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="contact-form">
+          <div class="form-row">
+            <div class="form-field"><label>NAME</label><input type="text" placeholder="Your name" /></div>
+            <div class="form-field"><label>EMAIL</label><input type="email" placeholder="your@email.com" /></div>
+          </div>
+          <div class="form-field"><label>SUBJECT</label><input type="text" placeholder="e.g. Job opportunity / Collaboration" /></div>
+          <div class="form-field"><label>MESSAGE</label><textarea rows="5" placeholder="Tell me about the opportunity or what you'd like to discuss..."></textarea></div>
+          <button class="form-submit" onclick="handleContactForm(this)">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            SEND_MESSAGE
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     FOOTER
+     ═══════════════════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-copy">Designed & built by <span>Surya Varshith</span> · 2026 · <span>v2.0-cyber</span></div>
+    <div class="footer-links">
+      <a href="https://github.com/leelesh08" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/leelesh-surya-varshith-karri" target="_blank">LinkedIn</a>
+      <a href="mailto:karrileeleshsuryavarshith@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<!-- External JavaScript -->
+<script src="js/script.js"></script>
+</body>
+</html>

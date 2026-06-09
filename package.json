@@ -1,0 +1,32 @@
+{
+  "name": "surya-varshith-portfolio",
+  "version": "2.0.0",
+  "description": "Cybersecurity professional portfolio with matrix-themed design",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build required - static site'",
+    "preview": "python -m http.server 3000"
+  },
+  "keywords": [
+    "cybersecurity",
+    "portfolio",
+    "security-professional",
+    "hacker-theme",
+    "responsive-design"
+  ],
+  "author": "Surya Varshith",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leelesh08/portfolio.git"
+  },
+  "homepage": "https://github.com/leelesh08/portfolio",
+  "devDependencies": {
+    "csso-cli": "^4.1.0",
+    "terser": "^5.24.0"
+  },
+  "optionalDependencies": {
+    "lighthouse": "^10.0.0"
+  }
+}
